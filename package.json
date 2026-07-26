@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/map-get-or-set",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Get an existing Map value or lazily create and store one.",
   "keywords": [
     "get",
